@@ -1,0 +1,88 @@
+{
+  "approved_vendors": [
+    {"vendor_id": "V-001", "name": "Acme Office Supplies Inc.", "tax_id": "12-3456789"},
+    {"vendor_id": "V-002", "name": "Bluepeak Logistics LLC", "tax_id": "45-6789012"},
+    {"vendor_id": "V-003", "name": "Meridian Cloud Services", "tax_id": "78-9012345"},
+    {"vendor_id": "V-004", "name": "Nordholm Industrial Parts", "tax_id": "23-4567890"},
+    {"vendor_id": "V-005", "name": "Vertex Staffing Solutions", "tax_id": "56-7890123"}
+  ],
+  "purchase_orders": [
+    {
+      "po_number": "PO-10234",
+      "vendor_id": "V-001",
+      "vendor_name": "Acme Office Supplies Inc.",
+      "amount": 4250.00,
+      "currency": "USD",
+      "tolerance_pct": 2,
+      "status": "open",
+      "description": "Q3 office furniture restock",
+      "date_issued": "2026-06-01"
+    },
+    {
+      "po_number": "PO-10235",
+      "vendor_id": "V-002",
+      "vendor_name": "Bluepeak Logistics LLC",
+      "amount": 12800.00,
+      "currency": "USD",
+      "tolerance_pct": 3,
+      "status": "open",
+      "description": "Freight - June shipments",
+      "date_issued": "2026-06-03"
+    },
+    {
+      "po_number": "PO-10240",
+      "vendor_id": "V-003",
+      "vendor_name": "Meridian Cloud Services",
+      "amount": 9600.00,
+      "currency": "USD",
+      "tolerance_pct": 1,
+      "status": "open",
+      "description": "Annual cloud hosting - Q3",
+      "date_issued": "2026-06-10"
+    },
+    {
+      "po_number": "PO-10241",
+      "vendor_id": "V-004",
+      "vendor_name": "Nordholm Industrial Parts",
+      "amount": 18500.00,
+      "currency": "USD",
+      "tolerance_pct": 5,
+      "status": "open",
+      "description": "Replacement parts - Line 2",
+      "date_issued": "2026-06-12"
+    },
+    {
+      "po_number": "PO-10250",
+      "vendor_id": "V-005",
+      "vendor_name": "Vertex Staffing Solutions",
+      "amount": 6000.00,
+      "currency": "USD",
+      "tolerance_pct": 2,
+      "status": "open",
+      "description": "Temp staffing - July",
+      "date_issued": "2026-06-15"
+    },
+    {
+      "po_number": "PO-10251",
+      "vendor_id": "V-002",
+      "vendor_name": "Bluepeak Logistics LLC",
+      "amount": 22000.00,
+      "currency": "USD",
+      "tolerance_pct": 3,
+      "status": "open",
+      "description": "Freight - July shipments (billed across multiple invoices)",
+      "date_issued": "2026-06-20"
+    },
+    {
+      "po_number": "PO-10260",
+      "vendor_id": "V-001",
+      "vendor_name": "Acme Office Supplies Inc.",
+      "amount": 3100.00,
+      "currency": "USD",
+      "tolerance_pct": 2,
+      "status": "closed",
+      "description": "Q2 office furniture (fully paid)",
+      "date_issued": "2026-05-01"
+    }
+  ]
+}

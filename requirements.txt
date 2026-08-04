@@ -1,0 +1,8 @@
+pdfplumber
+reportlab
+rapidfuzz
+pytesseract
+PyMuPDF
+Pillow
+anthropic
+flask

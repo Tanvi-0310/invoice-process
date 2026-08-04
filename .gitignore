@@ -1,0 +1,13 @@
+﻿venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Personal interview rehearsal notes - not part of the deliverable
+DEMO_SCRIPT.md
+
+# Runtime state - regenerated on first run, not source data
+data/processed_invoices.json
+
+# User-uploaded test files from the web UI
+invoices/uploads/
